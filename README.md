@@ -76,8 +76,9 @@
 
 ## 8. 참고문헌
 C프로그래밍 수업 강의 자료
+Gemini, 코드 구현 및 디버깅·보고서 작성 보조
 
 ## 별첨. 소스코드
-baseball.c : 게임 메인 로직 및 입출력·판정 구현
-baseball.h : 헤더 파일
-CMakeLists.txt : CLion 빌드 설정 파일
+- baseball.c : 게임 메인 로직 및 입출력·판정 구현
+- baseball.h : 헤더 파일
+- CMakeLists.txt : CLion 빌드 설정 파일
