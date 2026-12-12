@@ -6,7 +6,7 @@
 void print_zone(void) {
 }
 
-int main(void) {
+int main(void) {  // 스트라이크 존 표시
     SetConsoleOutputCP(65001);
     int ball[9], guess, strike = 0, out = 0;
 
@@ -40,16 +40,16 @@ int main(void) {
         if (strike == 3) {
             out++;
             strike = 0;
-            printf("스트라이크 3번 아웃 카운트 1 증가 (현재 아웃: %d)\n", out);
+            printf("스트라이크 3번 아웃 카운트 1 증가 (현재 아웃: %d)\n", out); // 위치를 맞추었을 경우 스트라이크 +1점
         }
 
-        if (out == 3) {
+        if (out == 3) { // 아웃 카운트 3개 적립시 게임 종료 패배
             printf("\n아웃 카운트 3개\n");
             printf("\nGame Over\n");
             return 0;
         }
     }
 
-    printf("\n공 9번을 모두 던졌습니다.\n");
+    printf("\n공 9번을 모두 던졌습니다.\n"); // 공 9개 모두 던졌을 경우 게임 종료
     return 0;
 }
